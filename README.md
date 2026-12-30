@@ -96,6 +96,26 @@ For researcher-controlled workflow assessment and proposal generation, see the
 For software architecture and development conventions, see the
 [developer guide](docs/developer_guide/architecture.md).
 
+## Current implementation status
+
+The currently usable command-line capabilities are STAR junction-table
+import and non-executing workflow proposal generation. The workflow
+registry also describes partial and planned stages; registration does
+not mean that a capability is implemented or executable.
+
+Researchers can import their own plain-text or gzip-compressed STAR
+`SJ.out.tab` files. Synthetic examples are optional and are provided
+only for demonstration and testing. The importer records junction-level
+evidence; it does not calculate PSI or establish complete transcript
+isoforms.
+
+Start with the [getting started guide](docs/user_guide/getting_started.md).
+Additional guides:
+
+- [Capabilities and stage IDs](docs/user_guide/capabilities_and_stage_ids.md)
+- [Toy data walkthrough](docs/user_guide/toy_data_walkthrough.md)
+- [Troubleshooting](docs/user_guide/troubleshooting.md)
+
 ## Repository organization
 
 - `src/neuroisoform/` — Python package source.

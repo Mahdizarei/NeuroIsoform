@@ -201,3 +201,17 @@ that may not yet be implemented.
 See the
 [workflow specification](../developer_guide/workflow_specification_v1.0.md)
 for the broader design and intended workflow architecture.
+
+## Current registered stage identifiers
+
+Use exact stage IDs from the installed workflow registry. The current
+registry includes `transcript_quantification_import`; a display name
+such as `transcript_quantification` is not necessarily a valid ID.
+
+The registry includes planned and partial stages. Their registration
+does not establish that an input adapter, analysis implementation, or
+executor is available. In particular, the current proposal command is
+a planning operation and does not execute registered stages.
+
+For the current stage list and implementation distinctions, see
+[Capabilities and stage IDs](capabilities_and_stage_ids.md).
