@@ -116,5 +116,8 @@ Early development. Interfaces, methods, and scientific scope may change.
 
 ## License
 
-A license has not yet been selected. No license should be inferred
-from this README.
+NeuroIsoform is licensed under the Apache License, Version 2.0.
+You may obtain a copy of the license in the [LICENSE](LICENSE) file
+or at https://www.apache.org/licenses/LICENSE-2.0.
+
+Copyright 2026 Mahdi Zarei.
