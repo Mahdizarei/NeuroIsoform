@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.wheels/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local outputs and logs
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Research data and large generated files
+data/
+raw_data/
+processed_data/
+results/
+references/
+*.fastq
+*.fastq.gz
+*.bam
+*.cram
+*.sam
+*.bai
+*.crai
+*.bigWig
+*.bw
+*.h5ad
+*.loom
+*.rds
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local development backups and incomplete staging files
+*.before_*
+*.staging
+*.bak
+*.egg-info/
+
+# Generated caches
+.pytest_cache/
+.ruff_cache/

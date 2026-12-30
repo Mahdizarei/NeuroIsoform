@@ -1,0 +1,39 @@
+{
+  "manifest_version": "1.0.0",
+  "dataset": {
+    "dataset_id": null,
+    "title": null,
+    "description": null,
+    "source_repository": null,
+    "accession": null,
+    "source_url": null,
+    "publication_doi": null,
+    "organism": null,
+    "biological_system": null,
+    "assay": null,
+    "sequencing_strategy": null,
+    "read_type": null
+  },
+  "reference": {
+    "genome_assembly": null,
+    "annotation_source": null,
+    "annotation_release": null
+  },
+  "access": {
+    "license": null,
+    "access_restrictions": null,
+    "redistribution_allowed": null
+  },
+  "files": [
+    {
+      "relative_path": null,
+      "file_role": null,
+      "file_format": null,
+      "size_bytes": null,
+      "sha256": null,
+      "original_or_derived": null
+    }
+  ],
+  "processing_history": [],
+  "notes": []
+}

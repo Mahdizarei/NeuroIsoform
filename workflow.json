@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "selected_stages": [
+    "star_junction_import"
+  ],
+  "available_capabilities": [
+    "star_sj_file",
+    "sample_metadata",
+    "genome_assembly"
+  ],
+  "input_formats": [
+    "STAR_SJ_OUT_TAB"
+  ]
+}
